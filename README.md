@@ -3,38 +3,33 @@
 A public arrival guide website for international students preparing their first
 days at Fudan University.
 
-## GitHub Pages
+## Live Site
 
-The static website is exported to `docs/` so it can be hosted by GitHub Pages.
+https://star-leng.github.io/fudan-iso/
 
-After pushing this repository to GitHub:
-
-1. Open the repository on GitHub.
-2. Go to `Settings` > `Pages`.
-3. Set `Source` to `Deploy from a branch`.
-4. Select branch `main` and folder `/docs`.
-5. Save.
-
-The public URL will usually be:
+## Project Structure
 
 ```text
-https://<github-username>.github.io/<repository-name>/
+docs/
+  index.html      Website content
+  styles.css      Website styling
+  assets/         Images and icons
 ```
 
-## Update The Site
+GitHub Pages is configured to publish the `docs/` folder from the `main` branch.
 
-Edit the main website files:
+## Update The Website
 
-- `app/page.tsx`
-- `app/globals.css`
-- `public/`
-
-Then rebuild and export the static GitHub Pages version:
+Edit the files in `docs/`, then commit and push:
 
 ```bash
-npm install
-npm run build
-npm run export:github-pages
+git add docs README.md
+git commit -m "Update website"
+git push
 ```
 
-Commit and push the updated `docs/` folder.
+## Note
+
+This is an unofficial guide based on personal experience. Details may change, so
+students should confirm current requirements with Fudan University or the
+relevant official service provider.
